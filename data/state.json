@@ -894,7 +894,7 @@
    }
   },
   "MRNA": {
-   "fetched": 1798165751,
+   "fetched": 1798403398,
    "data": {
     "buyers": 0,
     "buy_value": 0,
@@ -1398,7 +1398,7 @@
    }
   },
   "AVGO": {
-   "fetched": 1798107020,
+   "fetched": 1798403398,
    "data": {
     "buyers": 0,
     "buy_value": 0,
@@ -1814,7 +1814,7 @@
    }
   },
   "MSTR": {
-   "fetched": 1798321026,
+   "fetched": 1798403398,
    "data": {
     "buyers": 0,
     "buy_value": 0,
@@ -3102,7 +3102,7 @@
    }
   },
   "SHOP": {
-   "fetched": 1798241322,
+   "fetched": 1798403398,
    "data": {
     "buyers": 0,
     "buy_value": 0,
@@ -3382,7 +3382,7 @@
    }
   },
   "XE": {
-   "fetched": 1798321026,
+   "fetched": 1798403398,
    "data": {
     "buyers": 0,
     "buy_value": 0,
@@ -3566,7 +3566,7 @@
    }
   },
   "BMNR": {
-   "fetched": 1798134074,
+   "fetched": 1798403398,
    "data": {
     "buyers": 0,
     "buy_value": 0,
@@ -3646,9 +3646,9 @@
    "pct_below_52w_high": 45.89,
    "pct_below_day_high": 0.81,
    "market_time": 1798135202,
-   "score": 27,
+   "score": 33,
    "categories": {
-    "attention": 0,
+    "attention": 6,
     "tape": 27,
     "insider": 0
    },
@@ -3656,6 +3656,7 @@
     "Volume 2.2x normal pace",
     "Up 3.7% today",
     "Up 18% over 20 sessions",
+    "Trending on Stocktwits",
     "On Yahoo's top gainers list",
     "On Yahoo's most active list"
    ],
@@ -3715,6 +3716,11 @@
    "earnings_ts": 1794258000,
    "headlines": [
     {
+     "title": "“90% of Chip Materials Come From China,” per Dan Ives. How Much of That Does Micron’s $3 Billion Plan Cover?",
+     "link": "https://www.tikr.com/blog/90-of-chip-materials-come-from-china-per-dan-ives-how-much-of-that-does-microns-3-billion-plan-cover?ref=yahoofinance&tlnk=yf-261227-3hjh4h6h&.tsrc=rss",
+     "ts": 1798388422
+    },
+    {
      "title": "Why USA Rare Earth Stock Surged 19.7% This Week",
      "link": "https://www.fool.com/coverage/market-movers/2026/12/26/why-usa-rare-earth-stock-surged-19-7-this-week/?.tsrc=rss",
      "ts": 1798313319
@@ -3723,11 +3729,156 @@
      "title": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight",
      "link": "https://247wallst.com/investing/2026/12/25/usa-rare-earth-rose-5-on-christmas-eve-despite-a-u-s-china-truce-extension-that-sank-rare-earth-stocks-overnight/?.tsrc=rss",
      "ts": 1798211257
+    }
+   ]
+  },
+  {
+   "symbol": "XE",
+   "name": "X-Energy, Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NasdaqGS",
+   "price": 10.75,
+   "day_change_pct": 7.39,
+   "relative_volume": 0.83,
+   "avg_dollar_volume": 94759717,
+   "momentum_20d_pct": 30.78,
+   "above_ma20_pct": 23.5,
+   "daily_volatility_pct": 6.13,
+   "pct_below_52w_high": 71.02,
+   "pct_below_day_high": 3.93,
+   "market_time": 1798135200,
+   "score": 26,
+   "categories": {
+    "attention": 6,
+    "tape": 20,
+    "insider": 0
+   },
+   "reasons": [
+    "Up 7.4% today",
+    "Up 31% over 20 sessions",
+    "Trending on Stocktwits",
+    "On Yahoo's top gainers list"
+   ],
+   "flags": [
+    "Very volatile: typical daily swing 6.1%",
+    "Insiders sold $2,943,500 recently"
+   ],
+   "market_cap": 4368435712,
+   "earnings_ts": 1794490200,
+   "headlines": [
+    {
+     "title": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
+     "link": "https://www.fool.com/earnings/takeaways/2026/12/25/x-energy-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+     "ts": 1798212931
     },
     {
-     "title": "USA Rare Earth Stock Is Down 42% in 2026. Bargain or Trap?",
-     "link": "https://www.fool.com/investing/2026/12/25/usa-rare-earth-is-down-42-in-2026-bargain-or-trap/?.tsrc=rss",
-     "ts": 1798206602
+     "title": "X-Energy (XE) Catches the Santa Claus Rally Wave",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-catches-santa-113902574.html?.tsrc=rss",
+     "ts": 1798198742
+    },
+    {
+     "title": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy",
+     "link": "https://www.marketbeat.com/articles/amazon-goes-nuclear-what-its-power-deal-means-for-vistra-and-x-energy/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "ts": 1798048200
+    }
+   ]
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corporation",
+   "instrument_type": "EQUITY",
+   "exchange": "NasdaqGS",
+   "price": 141.83,
+   "day_change_pct": 0.72,
+   "relative_volume": 0.42,
+   "avg_dollar_volume": 38820804483,
+   "momentum_20d_pct": -5.0,
+   "above_ma20_pct": 2.81,
+   "daily_volatility_pct": 4.37,
+   "pct_below_52w_high": 41.72,
+   "pct_below_day_high": 1.21,
+   "market_time": 1798135200,
+   "score": 23,
+   "categories": {
+    "attention": 23,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#1 on Reddit (36 mentions/24h)",
+    "Reddit mentions up 1.6x in 24h",
+    "Trending on Yahoo Finance",
+    "On Yahoo's most active list"
+   ],
+   "flags": [
+    "Lots of chatter without matching volume",
+    "Insiders sold $3,915,375 recently"
+   ],
+   "market_cap": 3403919917056,
+   "earnings_ts": 1794949200,
+   "headlines": [
+    {
+     "title": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
+     "link": "https://www.fool.com/investing/2026/12/27/prediction-these-2-biotech-stocks-will-deliver-market-beating-returns-over-the-next-5-years/?.tsrc=rss",
+     "ts": 1798401902
+    },
+    {
+     "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+     "link": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss",
+     "ts": 1798401181
+    },
+    {
+     "title": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
+     "link": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss",
+     "ts": 1798400222
+    }
+   ]
+  },
+  {
+   "symbol": "SHOP",
+   "name": "Shopify Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NasdaqGS",
+   "price": 179.99,
+   "day_change_pct": 0.85,
+   "relative_volume": 0.34,
+   "avg_dollar_volume": 3129578010,
+   "momentum_20d_pct": 34.93,
+   "above_ma20_pct": 16.16,
+   "daily_volatility_pct": 3.25,
+   "pct_below_52w_high": 2.44,
+   "pct_below_day_high": 2.44,
+   "market_time": 1798135200,
+   "score": 23,
+   "categories": {
+    "attention": 10,
+    "tape": 13,
+    "insider": 0
+   },
+   "reasons": [
+    "Up 35% over 20 sessions",
+    "Within 2.4% of its 52-week high",
+    "Trending on Stocktwits",
+    "Trending on Yahoo Finance"
+   ],
+   "flags": [],
+   "market_cap": 231561101312,
+   "earnings_ts": 1793712600,
+   "headlines": [
+    {
+     "title": "Shopify Stock Has Nearly Doubled From Its May Low. Here's My Price Estimate for the End of 2027.",
+     "link": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss",
+     "ts": 1798398422
+    },
+    {
+     "title": "How Investors Are Reacting To Shopify (SHOP) Shell Launch And Holiday Sales",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-shopify-shop-shell-190628546.html?.tsrc=rss",
+     "ts": 1798398388
+    },
+    {
+     "title": "Shopify (SHOP), What Is Drawing Fresh Attention To The Stock?",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-drawing-fresh-attention-180609904.html?.tsrc=rss",
+     "ts": 1798394769
     }
    ]
   },
@@ -3802,8 +3953,7 @@
    },
    "reasons": [
     "Up 26% over 20 sessions",
-    "#26 on Reddit (3 mentions/24h)",
-    "Trending on Yahoo Finance",
+    "#11 on Reddit (8 mentions/24h)",
     "On Yahoo's most active list"
    ],
    "flags": [
@@ -3813,162 +3963,19 @@
    "earnings_ts": 1797541200,
    "headlines": [
     {
-     "title": "Warning for Micron: “Value Guys Start Pitching Memory Names” at the Tail End of the Cycle, per Porter Collins",
-     "link": "https://www.tikr.com/blog/warning-for-micron-value-guys-start-pitching-memory-names-at-the-tail-end-of-the-cycle-per-porter-collins?ref=yahoofinance&tlnk=yf-261227-q34gmvc9&.tsrc=rss",
-     "ts": 1798384833
+     "title": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
+     "link": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss",
+     "ts": 1798400222
     },
     {
-     "title": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027?",
-     "link": "https://www.fool.com/investing/2026/12/27/the-best-performing-ai-stocks-of-2026-were-memory-stocks-are-they-buys-for-2027/?.tsrc=rss",
-     "ts": 1798384802
+     "title": "Where Will Micron Stock Be in 5 Years?",
+     "link": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss",
+     "ts": 1798395782
     },
     {
-     "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
-     "link": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html?.tsrc=rss",
-     "ts": 1798372800
-    }
-   ]
-  },
-  {
-   "symbol": "AMZN",
-   "name": "Amazon.com, Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 274.21,
-   "day_change_pct": 0.36,
-   "relative_volume": 0.33,
-   "avg_dollar_volume": 11626438092,
-   "momentum_20d_pct": 12.18,
-   "above_ma20_pct": 6.2,
-   "daily_volatility_pct": 1.85,
-   "pct_below_52w_high": 4.52,
-   "pct_below_day_high": 0.5,
-   "market_time": 1798135201,
-   "score": 14,
-   "categories": {
-    "attention": 4,
-    "tape": 10,
-    "insider": 0
-   },
-   "reasons": [
-    "Up 12% over 20 sessions",
-    "Within 4.5% of its 52-week high",
-    "#36 on Reddit (2 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 2965070413824,
-   "earnings_ts": 1793304000,
-   "headlines": [
-    {
-     "title": "Amazon Is “One of the Most Underappreciated Robotics Plays.” Goldman’s Cost Math Says Retail Margins Have Room to Run",
-     "link": "https://www.tikr.com/blog/amazon-is-one-of-the-most-underappreciated-robotics-plays-goldmans-cost-math-says-retail-margins-have-room-to-run?ref=yahoofinance&tlnk=yf-261227-q449r3fm&.tsrc=rss",
-     "ts": 1798374547
-    },
-    {
-     "title": "Barclays Sees Anthropic’s Growth Slowing. That’s Bad News for Broadcom, Which Backstops Its Racks",
-     "link": "https://www.tikr.com/blog/barclays-sees-anthropics-growth-slowing-thats-bad-news-for-broadcom-which-backstops-its-racks?ref=yahoofinance&tlnk=yf-261227-jrwrpx4h&.tsrc=rss",
-     "ts": 1798374019
-    },
-    {
-     "title": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy?",
-     "link": "https://www.tikr.com/blog/barclays-sees-anthropics-quarterly-growth-slowing-to-about-14-we-see-4q-as-the-trough-time-to-buy?ref=yahoofinance&tlnk=yf-261227-f3mp242x&.tsrc=rss",
-     "ts": 1798369924
-    }
-   ]
-  },
-  {
-   "symbol": "FOX",
-   "name": "Fox Corporation",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 66.17,
-   "day_change_pct": 1.74,
-   "relative_volume": 0.61,
-   "avg_dollar_volume": 81510731,
-   "momentum_20d_pct": 14.11,
-   "above_ma20_pct": 6.83,
-   "daily_volatility_pct": 1.57,
-   "pct_below_52w_high": 2.94,
-   "pct_below_day_high": 0.08,
-   "market_time": 1798135201,
-   "score": 14,
-   "categories": {
-    "attention": 4,
-    "tape": 10,
-    "insider": 0
-   },
-   "reasons": [
-    "Up 14% over 20 sessions",
-    "Within 2.9% of its 52-week high",
-    "#40 on Reddit (2 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 27910598656,
-   "earnings_ts": 1793626200,
-   "headlines": [
-    {
-     "title": "Citi’s Top US Interactive Media & Entertainment Stock Picks",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/citi-top-us-interactive-media-121926701.html?.tsrc=rss",
-     "ts": 1798114766
-    },
-    {
-     "title": "Fox Stock: Was It The Industry Or The Company?",
-     "link": "https://www.trefis.com/stock/foxa/articles/638030/fox-stock-was-it-the-industry-or-the-company/2026-12-23?.tsrc=rss",
-     "ts": 1798050004
-    },
-    {
-     "title": "Fox Corporation (FOXA) Detracted on $22B Roku Purchase Despite Strong World Cup Broadcasts",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/fox-corporation-foxa-detracted-22b-164944062.html?.tsrc=rss",
-     "ts": 1798044584
-    }
-   ]
-  },
-  {
-   "symbol": "SPCX",
-   "name": "Space Exploration Technologies ",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 155.15,
-   "day_change_pct": 0.15,
-   "relative_volume": 0.38,
-   "avg_dollar_volume": 17903088542,
-   "momentum_20d_pct": 21.74,
-   "above_ma20_pct": 9.29,
-   "daily_volatility_pct": 2.55,
-   "pct_below_52w_high": 31.24,
-   "pct_below_day_high": 1.3,
-   "market_time": 1798135200,
-   "score": 13,
-   "categories": {
-    "attention": 8,
-    "tape": 5,
-    "insider": 0
-   },
-   "reasons": [
-    "Up 22% over 20 sessions",
-    "#16 on Reddit (5 mentions/24h)",
-    "On Yahoo's most active list"
-   ],
-   "flags": [
-    "Insiders sold $18,870,732 recently"
-   ],
-   "market_cap": 2107102068736,
-   "earnings_ts": 1792526400,
-   "headlines": [
-    {
-     "title": "Anthropic Pays SpaceX Up to 3.6x Cloud Rates, per Citi. Can SpaceX Keep Selling Compute “at a Premium”?",
-     "link": "https://www.tikr.com/blog/anthropic-pays-spacex-up-to-3-6x-cloud-rates-per-citi-can-spacex-keep-selling-compute-at-a-premium?ref=yahoofinance&tlnk=yf-261227-8r9pp4g7&.tsrc=rss",
-     "ts": 1798380397
-    },
-    {
-     "title": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
-     "link": "https://beincrypto.com/ron-baron-spacex-stock-25x-upside/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-     "ts": 1798379212
-    },
-    {
-     "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
-     "link": "https://www.fool.com/investing/2026/12/27/1-artificial-intelligence-ai-stock-that-could-be-worth-more-than-nvidia-5-years-from-now/?.tsrc=rss",
-     "ts": 1798377721
+     "title": "Why Micron Stock Could Soar in 2027",
+     "link": "https://www.fool.com/investing/2026/12/27/why-micron-stock-could-soar-in-2027/?.tsrc=rss",
+     "ts": 1798394702
     }
    ]
   },
@@ -3995,7 +4002,7 @@
    },
    "reasons": [
     "Up 18% over 20 sessions",
-    "#8 on Reddit (10 mentions/24h)"
+    "#15 on Reddit (6 mentions/24h)"
    ],
    "flags": [
     "Insiders sold $23,771,272 recently"
@@ -4004,68 +4011,67 @@
    "earnings_ts": 1793739600,
    "headlines": [
     {
-     "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test",
-     "link": "https://www.tikr.com/blog/amd-fell-6-2-in-a-week-on-new-chip-curbs-its-17-billion-forecast-is-the-real-test?ref=yahoofinance&tlnk=yf-261227-2426fcv4&.tsrc=rss",
-     "ts": 1798384809
+     "title": "5 Stocks Jim Cramer Prefers Over Their Rivals",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html?.tsrc=rss",
+     "ts": 1798398765
     },
     {
-     "title": "AI Coding Agents Spend “Very Different Machine Time” on Intel and AMD Chips, per SemiAnalysis. That’s Bad News for Intel",
-     "link": "https://www.tikr.com/blog/ai-coding-agents-spend-very-different-machine-time-on-intel-and-amd-chips-per-semianalysis-thats-bad-news-for-intel?ref=yahoofinance&tlnk=yf-261227-3qmrjq5h&.tsrc=rss",
-     "ts": 1798383997
+     "title": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
+     "link": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss",
+     "ts": 1798398109
     },
     {
-     "title": "AMD’s Data Center Opportunity Could Be Bigger Than Its CPU Business",
-     "link": "https://247wallst.com/investing/2026/12/27/amds-data-center-opportunity-could-be-bigger-than-its-cpu-business/?.tsrc=rss",
-     "ts": 1798383877
+     "title": "Nvidia Or Anthropic? Own Both, But Not Equally",
+     "link": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss",
+     "ts": 1798397405
     }
    ]
   },
   {
-   "symbol": "NVDA",
-   "name": "NVIDIA Corporation",
+   "symbol": "AVGO",
+   "name": "Broadcom Inc.",
    "instrument_type": "EQUITY",
    "exchange": "NasdaqGS",
-   "price": 141.83,
-   "day_change_pct": 0.72,
-   "relative_volume": 0.42,
-   "avg_dollar_volume": 38820804483,
-   "momentum_20d_pct": -5.0,
-   "above_ma20_pct": 2.81,
-   "daily_volatility_pct": 4.37,
-   "pct_below_52w_high": 41.72,
-   "pct_below_day_high": 1.21,
-   "market_time": 1798135200,
+   "price": 398.38,
+   "day_change_pct": -0.32,
+   "relative_volume": 0.28,
+   "avg_dollar_volume": 13992873299,
+   "momentum_20d_pct": 32.41,
+   "above_ma20_pct": 15.13,
+   "daily_volatility_pct": 3.58,
+   "pct_below_52w_high": 19.52,
+   "pct_below_day_high": 0.7,
+   "market_time": 1798135201,
    "score": 12,
    "categories": {
-    "attention": 12,
-    "tape": 0,
+    "attention": 4,
+    "tape": 8,
     "insider": 0
    },
    "reasons": [
-    "#1 on Reddit (33 mentions/24h)",
-    "On Yahoo's most active list"
+    "Up 32% over 20 sessions",
+    "#33 on Reddit (2 mentions/24h)"
    ],
    "flags": [
-    "Lots of chatter without matching volume",
-    "Insiders sold $3,915,375 recently"
+    "Insiders sold $276,211,996 recently"
    ],
-   "market_cap": 3403919917056,
-   "earnings_ts": 1794949200,
+   "market_cap": 1905840619520,
+   "earnings_ts": 1804107600,
    "headlines": [
     {
-     "title": "Hormel Just Raised Its Dividend for the 61st Straight Year. Is the Stock a Buy?",
-     "link": "https://www.fool.com/investing/2026/12/27/hormel-raised-dividend-for-61st-straight-year-is-stock-buy/?.tsrc=rss",
-     "ts": 1798385702
+     "title": "AI debt insurance surges to record level",
+     "link": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html?.tsrc=rss",
+     "ts": 1798390800
     },
     {
-     "title": "Warren Buffett Sold Airline Stocks in 2020. Berkshire Now Owns More Than 10% of One of Them, and It Could Keep Buying in 2027.",
-     "link": "https://www.fool.com/investing/2026/12/27/warren-buffett-sold-airline-stocks-in-2020-berkshire-now-owns-more-than-10-of-one-of-them-and-it-could-keep-buying-in-2027/?.tsrc=rss",
-     "ts": 1798385702
+     "title": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner",
+     "link": "https://247wallst.com/investing/2026/12/27/not-apple-not-nvidia-this-could-be-2027s-biggest-stock-winner/?.tsrc=rss",
+     "ts": 1798389192
     },
     {
-     "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test",
-     "link": "https://www.tikr.com/blog/amd-fell-6-2-in-a-week-on-new-chip-curbs-its-17-billion-forecast-is-the-real-test?ref=yahoofinance&tlnk=yf-261227-2426fcv4&.tsrc=rss",
-     "ts": 1798384809
+     "title": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
+     "link": "https://www.trefis.com/stock/msft/articles/638683/microsoft-nvidia-and-4-giants-earn-470-billion-more/2026-12-27?.tsrc=rss",
+     "ts": 1798387205
     }
    ]
   },
@@ -4100,19 +4106,68 @@
    "earnings_ts": 1793304000,
    "headlines": [
     {
+     "title": "Robinhood's CEO Could Get $17.3 Billion. Buy The Stock?",
+     "link": "https://www.trefis.com/stock/hood/articles/638463/robinhood-s-ceo-could-get-17-3-billion-buy-the-stock/2026-12-27?.tsrc=rss",
+     "ts": 1798386907
+    },
+    {
+     "title": "Not Good: Coinbase Lost an Estimated $80 Million of Corporate Cash to a Bug. Customer Trust Is the Bigger Bill",
+     "link": "https://www.tikr.com/blog/not-good-coinbase-lost-an-estimated-80-million-of-corporate-cash-to-a-bug-customer-trust-is-the-bigger-bill?ref=yahoofinance&tlnk=yf-261227-jx64gjf8&.tsrc=rss",
+     "ts": 1798386731
+    },
+    {
      "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/?.tsrc=rss",
      "ts": 1798376465
+    }
+   ]
+  },
+  {
+   "symbol": "BMNR",
+   "name": "BitMine Immersion Technologies,",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 13.7,
+   "day_change_pct": 3.4,
+   "relative_volume": 0.79,
+   "avg_dollar_volume": 536938230,
+   "momentum_20d_pct": 1.93,
+   "above_ma20_pct": 9.54,
+   "daily_volatility_pct": 5.49,
+   "pct_below_52w_high": 60.16,
+   "pct_below_day_high": 1.72,
+   "market_time": 1798135202,
+   "score": 12,
+   "categories": {
+    "attention": 4,
+    "tape": 8,
+    "insider": 0
+   },
+   "reasons": [
+    "Up 3.4% today",
+    "Trending on Yahoo Finance",
+    "On Yahoo's most active list"
+   ],
+   "flags": [
+    "Earnings date unknown: check before relying on this"
+   ],
+   "market_cap": 8582378496,
+   "earnings_ts": null,
+   "headlines": [
+    {
+     "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
+     "link": "https://www.fool.com/investing/2026/12/26/bitmine-is-done-buying-ethereum-that-s-why-i-m-not-buying-bitmine/?.tsrc=rss",
+     "ts": 1798291682
     },
     {
-     "title": "Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money",
-     "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-was-a-smoother-ride-than-chip-stocks-for-nearly-half-of-2026-but-chips-made-the-money/cNdAgQbRaBs?.tsrc=rss",
-     "ts": 1798373171
+     "title": "Christmas carols played on live TV as BMNR chairman explains his paycheck",
+     "link": "https://www.thestreet.com/crypto/markets/christmas-carols-played-on-live-tv-as-bmnr-chairman-explains-his-paycheck?.tsrc=rss",
+     "ts": 1798214400
     },
     {
-     "title": "Coinbase’s Christmas Hack “Could Be Costly.” Circle Has 31% of USDC Riding on Coinbase",
-     "link": "https://www.tikr.com/blog/coinbases-christmas-hack-could-be-costly-circle-has-31-of-usdc-riding-on-coinbase?ref=yahoofinance&tlnk=yf-261227-3pq8pvqg&.tsrc=rss",
-     "ts": 1798365474
+     "title": "Bitmine Immersion Technologies (BMNR) Stock May Be A Bargain Following Pay Package News",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/bitmine-immersion-technologies-bmnr-stock-001241985.html?.tsrc=rss",
+     "ts": 1798157561
     }
    ]
   },
@@ -4149,84 +4204,86 @@
    "earnings_ts": 1793912400,
    "headlines": [
     {
-     "title": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave",
-     "link": "https://www.tikr.com/blog/jim-chanos-asks-why-any-ai-business-wholly-dependent-on-nvidia-should-trade-above-it-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261227-hv48xj68&.tsrc=rss",
-     "ts": 1798369665
+     "title": "“At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN?",
+     "link": "https://www.tikr.com/blog/at-least-four-neocloud-acquisitions-are-coming-in-2027-per-semianalysis-so-where-does-that-leave-nebius-and-iren?ref=yahoofinance&tlnk=yf-261227-j66cf33r&.tsrc=rss",
+     "ts": 1798394787
     },
     {
-     "title": "Why Nebius Stock Is Likely to Struggle in 2027",
-     "link": "https://www.fool.com/investing/2026/12/27/why-nebius-stock-is-likely-to-struggle-in-2027/?.tsrc=rss",
-     "ts": 1798364101
+     "title": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft",
+     "link": "https://www.tikr.com/blog/jim-cramer-the-domestic-users-of-semiconductors-are-the-winners-thats-good-news-for-meta-and-microsoft?ref=yahoofinance&tlnk=yf-261227-v5x2xhcg&.tsrc=rss",
+     "ts": 1798387643
     },
     {
-     "title": "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze",
-     "link": "https://www.tikr.com/blog/coreweaves-capacity-is-3x-more-than-every-neocloud-combined-cantor-says-scale-should-help-it-win-the-financing-squeeze?ref=yahoofinance&tlnk=yf-261225-xw265xjm&.tsrc=rss",
-     "ts": 1798201075
+     "title": "Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time",
+     "link": "https://www.tikr.com/blog/nvidia-will-retain-ownership-of-chips-wherever-there-are-questions-bad-news-for-iren-which-sells-it-gpu-time?ref=yahoofinance&tlnk=yf-261227-r8wppx63&.tsrc=rss",
+     "ts": 1798386682
     }
    ]
   },
   {
-   "symbol": "DDOG",
-   "name": "Datadog, Inc.",
+   "symbol": "MSTR",
+   "name": "Strategy Inc",
    "instrument_type": "EQUITY",
    "exchange": "NasdaqGS",
-   "price": 196.83,
-   "day_change_pct": 0.84,
-   "relative_volume": 0.16,
-   "avg_dollar_volume": 1171195102,
-   "momentum_20d_pct": 24.38,
-   "above_ma20_pct": 6.9,
-   "daily_volatility_pct": 4.69,
-   "pct_below_52w_high": 34.54,
-   "pct_below_day_high": 0.59,
+   "price": 65.9,
+   "day_change_pct": 7.31,
+   "relative_volume": 0.89,
+   "avg_dollar_volume": 2353033454,
+   "momentum_20d_pct": -17.58,
+   "above_ma20_pct": -1.51,
+   "daily_volatility_pct": 6.15,
+   "pct_below_52w_high": 66.55,
+   "pct_below_day_high": 0.64,
    "market_time": 1798135201,
    "score": 11,
    "categories": {
-    "attention": 6,
-    "tape": 5,
+    "attention": 4,
+    "tape": 7,
     "insider": 0
    },
    "reasons": [
-    "Up 24% over 20 sessions",
-    "Trending on Stocktwits"
+    "Up 7.3% today",
+    "Trending on Yahoo Finance",
+    "On Yahoo's top gainers list",
+    "On Yahoo's most active list"
    ],
    "flags": [
-    "Insiders sold $12,882,565 recently"
+    "Very volatile: typical daily swing 6.2%"
    ],
-   "market_cap": 71064010752,
-   "earnings_ts": 1793799000,
+   "market_cap": 28708198400,
+   "earnings_ts": 1793304000,
    "headlines": [
     {
-     "title": "ServiceNow Lost Half Its Value, Not Its Customers",
-     "link": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24?.tsrc=rss",
-     "ts": 1798128906
+     "title": "Bitmine Is Done Buying Ethereum. That's Why I'm Not Buying Bitmine.",
+     "link": "https://www.fool.com/investing/2026/12/26/bitmine-is-done-buying-ethereum-that-s-why-i-m-not-buying-bitmine/?.tsrc=rss",
+     "ts": 1798291682
     },
     {
-     "title": "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
-     "link": "https://247wallst.com/investing/2026/12/24/nebius-eyes-pre-tax-breakeven-by-2027-the-funding-shift-bulls-watch/?.tsrc=rss",
-     "ts": 1798118104
+     "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
+     "link": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque/?.tsrc=rss",
+     "ts": 1798211627
     },
     {
-     "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
-     "link": "https://247wallst.com/investing/2026/12/23/any-investor-could-have-made-money-on-palo-altos-earnings-if-they-looked/?.tsrc=rss",
-     "ts": 1798079811
+     "title": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss",
+     "ts": 1798198288
     }
    ]
   },
   {
-   "symbol": "NFLX",
-   "name": "Netflix, Inc.",
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies ",
    "instrument_type": "EQUITY",
    "exchange": "NasdaqGS",
-   "price": 65.59,
-   "day_change_pct": 1.3,
-   "relative_volume": 0.45,
-   "avg_dollar_volume": 2697318592,
-   "momentum_20d_pct": 10.4,
-   "above_ma20_pct": 8.25,
-   "daily_volatility_pct": 1.85,
-   "pct_below_52w_high": 39.8,
-   "pct_below_day_high": 0.24,
+   "price": 155.15,
+   "day_change_pct": 0.15,
+   "relative_volume": 0.38,
+   "avg_dollar_volume": 17903088542,
+   "momentum_20d_pct": 21.74,
+   "above_ma20_pct": 9.29,
+   "daily_volatility_pct": 2.55,
+   "pct_below_52w_high": 31.24,
+   "pct_below_day_high": 1.3,
    "market_time": 1798135200,
    "score": 9,
    "categories": {
@@ -4235,124 +4292,76 @@
     "insider": 0
    },
    "reasons": [
-    "Up 10% over 20 sessions",
-    "#38 on Reddit (2 mentions/24h)",
+    "Up 22% over 20 sessions",
+    "#47 on Reddit (2 mentions/24h)",
     "On Yahoo's most active list"
    ],
+   "flags": [
+    "Insiders sold $18,870,732 recently"
+   ],
+   "market_cap": 2107102068736,
+   "earnings_ts": 1792526400,
+   "headlines": [
+    {
+     "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+     "link": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss",
+     "ts": 1798401181
+    },
+    {
+     "title": "5 Stocks Jim Cramer Prefers Over Their Rivals",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-jim-cramer-prefers-191245305.html?.tsrc=rss",
+     "ts": 1798398765
+    },
+    {
+     "title": "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside From Here",
+     "link": "https://www.tikr.com/blog/spacex-just-caught-an-entire-starship-stifel-sees-45-upside-from-here?ref=yahoofinance&tlnk=yf-261227-475jc8cg&.tsrc=rss",
+     "ts": 1798395628
+    }
+   ]
+  },
+  {
+   "symbol": "MRNA",
+   "name": "Moderna, Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NasdaqGS",
+   "price": 250.86,
+   "day_change_pct": -0.5,
+   "relative_volume": 0.38,
+   "avg_dollar_volume": 2706214428,
+   "momentum_20d_pct": 13.59,
+   "above_ma20_pct": 4.1,
+   "daily_volatility_pct": 3.71,
+   "pct_below_52w_high": 11.2,
+   "pct_below_day_high": 1.57,
+   "market_time": 1798135201,
+   "score": 9,
+   "categories": {
+    "attention": 4,
+    "tape": 5,
+    "insider": 0
+   },
+   "reasons": [
+    "Up 14% over 20 sessions",
+    "#25 on Reddit (3 mentions/24h)"
+   ],
    "flags": [],
-   "market_cap": 269333905408,
-   "earnings_ts": 1800565200,
+   "market_cap": 101503213568,
+   "earnings_ts": 1793971800,
    "headlines": [
     {
-     "title": "Michael Burry Warns Netflix Could Make a “Big Dumb Deal.” Its Easy Subscriber Growth Is Over, He Says",
-     "link": "https://www.tikr.com/blog/michael-burry-warns-netflix-could-make-a-big-dumb-deal-its-easy-subscriber-growth-is-over-he-says?ref=yahoofinance&tlnk=yf-261227-hcmp6whx&.tsrc=rss",
-     "ts": 1798377937
+     "title": "S&P 500’s 751% shock winner backs Warren Buffett’s will rule",
+     "link": "https://www.thestreet.com/investing/stocks/sp-500-751-winner-moderna-warren-buffett-will-rule?.tsrc=rss",
+     "ts": 1798398180
     },
     {
-     "title": "Netflix subscribers face a surprising $216 question",
-     "link": "https://www.thestreet.com/investing/netflix-subscribers-face-a-surprising-216-question?.tsrc=rss",
-     "ts": 1798345020
+     "title": "Merck (MRK) Stock Looks Like A Bargain On Cash Flow",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/merck-mrk-stock-looks-bargain-040829000.html?.tsrc=rss",
+     "ts": 1798344509
     },
     {
-     "title": "Netflix Has Fallen Behind Spotify. Is It Time to Switch Sides?",
-     "link": "https://247wallst.com/investing/2026/12/26/netflix-has-fallen-behind-spotify-is-it-time-to-switch-sides/?.tsrc=rss",
-     "ts": 1798294645
-    }
-   ]
-  },
-  {
-   "symbol": "META",
-   "name": "Meta Platforms, Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 736.89,
-   "day_change_pct": 0.91,
-   "relative_volume": 0.36,
-   "avg_dollar_volume": 10775490998,
-   "momentum_20d_pct": 20.82,
-   "above_ma20_pct": 10.69,
-   "daily_volatility_pct": 2.37,
-   "pct_below_52w_high": 5.51,
-   "pct_below_day_high": 1.04,
-   "market_time": 1798135201,
-   "score": 9,
-   "categories": {
-    "attention": 4,
-    "tape": 5,
-    "insider": 0
-   },
-   "reasons": [
-    "Up 21% over 20 sessions",
-    "#22 on Reddit (4 mentions/24h)"
-   ],
-   "flags": [
-    "Insiders sold $2,069,728 recently"
-   ],
-   "market_cap": 1883668611072,
-   "earnings_ts": 1792612800,
-   "headlines": [
-    {
-     "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test",
-     "link": "https://www.tikr.com/blog/amd-fell-6-2-in-a-week-on-new-chip-curbs-its-17-billion-forecast-is-the-real-test?ref=yahoofinance&tlnk=yf-261227-2426fcv4&.tsrc=rss",
-     "ts": 1798384809
-    },
-    {
-     "title": "AMD’s Data Center Opportunity Could Be Bigger Than Its CPU Business",
-     "link": "https://247wallst.com/investing/2026/12/27/amds-data-center-opportunity-could-be-bigger-than-its-cpu-business/?.tsrc=rss",
-     "ts": 1798383877
-    },
-    {
-     "title": "Apple Will Be “Eventually Swallowed by the Digital Singularity,” per Naval Ravikant. Can Its Premium Survive?",
-     "link": "https://www.tikr.com/blog/apple-will-be-eventually-swallowed-by-the-digital-singularity-per-naval-ravikant-can-its-premium-survive?ref=yahoofinance&tlnk=yf-261227-m9jq89h8&.tsrc=rss",
-     "ts": 1798376538
-    }
-   ]
-  },
-  {
-   "symbol": "CME",
-   "name": "CME Group Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 321.96,
-   "day_change_pct": 0.72,
-   "relative_volume": 0.21,
-   "avg_dollar_volume": 632916577,
-   "momentum_20d_pct": 3.28,
-   "above_ma20_pct": 1.77,
-   "daily_volatility_pct": 1.08,
-   "pct_below_52w_high": 2.19,
-   "pct_below_day_high": 0.08,
-   "market_time": 1798135201,
-   "score": 9,
-   "categories": {
-    "attention": 4,
-    "tape": 5,
-    "insider": 0
-   },
-   "reasons": [
-    "Within 2.2% of its 52-week high",
-    "#24 on Reddit (3 mentions/24h)"
-   ],
-   "flags": [
-    "Insiders sold $2,026,017 recently"
-   ],
-   "market_cap": 115240394752,
-   "earnings_ts": 1801661400,
-   "headlines": [
-    {
-     "title": "Morgan Stanley Stock and Other Financials Facing the Next Fed Rate Test",
-     "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-stock-other-financials-031132314.html?.tsrc=rss",
-     "ts": 1798341092
-    },
-    {
-     "title": "An XRP ETF Is Combining Every 10 Shares Into One. What Happens to XRP ETF Investors Who Own Fewer Than 10 Shares?",
-     "link": "https://247wallst.com/investing/cryptocurrency/2026/12/25/an-xrp-etf-is-combining-every-10-shares-into-one-what-happens-to-xrp-etf-investors-who-own-fewer-than-10-shares/?.tsrc=rss",
-     "ts": 1798208976
-    },
-    {
-     "title": "CME Group (CME), What Is Behind The Fresh Attention?",
-     "link": "https://finance.yahoo.com/markets/options/articles/cme-group-cme-behind-fresh-180941433.html?.tsrc=rss",
-     "ts": 1798135781
+     "title": "Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy?",
+     "link": "https://finance.yahoo.com/healthcare/articles/could-merck-mrk-near-first-031038432.html?.tsrc=rss",
+     "ts": 1798341038
     }
    ]
   },
@@ -4379,7 +4388,7 @@
    },
    "reasons": [
     "Within 4.7% of its 52-week high",
-    "#27 on Reddit (3 mentions/24h)"
+    "#26 on Reddit (3 mentions/24h)"
    ],
    "flags": [],
    "market_cap": 7288690688,
@@ -4409,7 +4418,7 @@
    },
    "reasons": [
     "Within 4.2% of its 52-week high",
-    "#35 on Reddit (2 mentions/24h)"
+    "#30 on Reddit (2 mentions/24h)"
    ],
    "flags": [],
    "market_cap": 5023339642880,
@@ -4417,49 +4426,19 @@
    "headlines": []
   },
   {
-   "symbol": "ICE",
-   "name": "Intercontinental Exchange Inc.",
+   "symbol": "MT",
+   "name": "Arcelor Mittal NY Registry Shar",
    "instrument_type": "EQUITY",
    "exchange": "NYSE",
-   "price": 181.88,
-   "day_change_pct": 0.9,
-   "relative_volume": 0.38,
-   "avg_dollar_volume": 644488065,
-   "momentum_20d_pct": 2.29,
-   "above_ma20_pct": 2.07,
-   "daily_volatility_pct": 1.09,
-   "pct_below_52w_high": 1.66,
-   "pct_below_day_high": 0.0,
-   "market_time": 1798135202,
-   "score": 9,
-   "categories": {
-    "attention": 4,
-    "tape": 5,
-    "insider": 0
-   },
-   "reasons": [
-    "Within 1.7% of its 52-week high",
-    "#41 on Reddit (2 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 101645172736,
-   "earnings_ts": 1793277000,
-   "headlines": []
-  },
-  {
-   "symbol": "NOW",
-   "name": "ServiceNow, Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NYSE",
-   "price": 80.26,
-   "day_change_pct": 2.79,
-   "relative_volume": 0.35,
-   "avg_dollar_volume": 1531042257,
-   "momentum_20d_pct": -12.91,
-   "above_ma20_pct": -3.47,
-   "daily_volatility_pct": 2.46,
-   "pct_below_52w_high": 49.68,
-   "pct_below_day_high": 0.01,
+   "price": 61.62,
+   "day_change_pct": 0.62,
+   "relative_volume": 0.23,
+   "avg_dollar_volume": 73245185,
+   "momentum_20d_pct": 6.41,
+   "above_ma20_pct": 3.07,
+   "daily_volatility_pct": 2.31,
+   "pct_below_52w_high": 22.67,
+   "pct_below_day_high": 0.32,
    "market_time": 1798135202,
    "score": 8,
    "categories": {
@@ -4468,42 +4447,11 @@
     "insider": 0
    },
    "reasons": [
-    "#44 on Reddit (2 mentions/24h)",
-    "Trending on Yahoo Finance"
+    "#6 on Reddit (14 mentions/24h)"
    ],
    "flags": [],
-   "market_cap": 83303219200,
-   "earnings_ts": 1793217600,
-   "headlines": []
-  },
-  {
-   "symbol": "UBER",
-   "name": "Uber Technologies, Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NYSE",
-   "price": 61.67,
-   "day_change_pct": 0.74,
-   "relative_volume": 0.29,
-   "avg_dollar_volume": 1378095592,
-   "momentum_20d_pct": -7.05,
-   "above_ma20_pct": -1.09,
-   "daily_volatility_pct": 1.53,
-   "pct_below_52w_high": 30.11,
-   "pct_below_day_high": 0.09,
-   "market_time": 1798135202,
-   "score": 8,
-   "categories": {
-    "attention": 8,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "#50 on Reddit (2 mentions/24h)",
-    "Trending on Yahoo Finance"
-   ],
-   "flags": [],
-   "market_cap": 125923852288,
-   "earnings_ts": 1793799000,
+   "market_cap": 46334230528,
+   "earnings_ts": 1801747800,
    "headlines": []
   },
   {
@@ -4528,7 +4476,7 @@
     "insider": 0
    },
    "reasons": [
-    "#6 on Reddit (13 mentions/24h)"
+    "#9 on Reddit (9 mentions/24h)"
    ],
    "flags": [],
    "market_cap": 11640186880,
@@ -4565,6 +4513,35 @@
    "headlines": []
   },
   {
+   "symbol": "MD",
+   "name": "Pediatrix Medical Group, Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 28.39,
+   "day_change_pct": 0.28,
+   "relative_volume": 0.29,
+   "avg_dollar_volume": 23157580,
+   "momentum_20d_pct": -6.86,
+   "above_ma20_pct": -3.49,
+   "daily_volatility_pct": 1.63,
+   "pct_below_52w_high": 15.86,
+   "pct_below_day_high": 0.87,
+   "market_time": 1798135202,
+   "score": 8,
+   "categories": {
+    "attention": 8,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#12 on Reddit (8 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 2217960704,
+   "earnings_ts": 1793277000,
+   "headlines": []
+  },
+  {
    "symbol": "TSLA",
    "name": "Tesla, Inc.",
    "instrument_type": "EQUITY",
@@ -4594,20 +4571,20 @@
    "headlines": []
   },
   {
-   "symbol": "MD",
-   "name": "Pediatrix Medical Group, Inc.",
+   "symbol": "GOOG",
+   "name": "Alphabet Inc.",
    "instrument_type": "EQUITY",
-   "exchange": "NYSE",
-   "price": 28.39,
-   "day_change_pct": 0.28,
-   "relative_volume": 0.29,
-   "avg_dollar_volume": 23157580,
-   "momentum_20d_pct": -6.86,
-   "above_ma20_pct": -3.49,
-   "daily_volatility_pct": 1.63,
-   "pct_below_52w_high": 15.86,
-   "pct_below_day_high": 0.87,
-   "market_time": 1798135202,
+   "exchange": "NasdaqGS",
+   "price": 289.2,
+   "day_change_pct": 1.3,
+   "relative_volume": 0.31,
+   "avg_dollar_volume": 6744754780,
+   "momentum_20d_pct": 6.72,
+   "above_ma20_pct": 4.01,
+   "daily_volatility_pct": 2.5,
+   "pct_below_52w_high": 28.5,
+   "pct_below_day_high": 0.06,
+   "market_time": 1798135201,
    "score": 8,
    "categories": {
     "attention": 8,
@@ -4615,11 +4592,11 @@
     "insider": 0
    },
    "reasons": [
-    "#14 on Reddit (5 mentions/24h)"
+    "#19 on Reddit (4 mentions/24h)"
    ],
    "flags": [],
-   "market_cap": 2217960704,
-   "earnings_ts": 1793277000,
+   "market_cap": 3555424731136,
+   "earnings_ts": 1793217600,
    "headlines": []
   },
   {
@@ -4644,7 +4621,7 @@
     "insider": 0
    },
    "reasons": [
-    "#15 on Reddit (5 mentions/24h)"
+    "#20 on Reddit (4 mentions/24h)"
    ],
    "flags": [],
    "market_cap": 12194277376,
@@ -4652,111 +4629,20 @@
    "headlines": []
   },
   {
-   "symbol": "GOOG",
-   "name": "Alphabet Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 289.2,
-   "day_change_pct": 1.3,
-   "relative_volume": 0.31,
-   "avg_dollar_volume": 6744754780,
-   "momentum_20d_pct": 6.72,
-   "above_ma20_pct": 4.01,
-   "daily_volatility_pct": 2.5,
-   "pct_below_52w_high": 28.5,
-   "pct_below_day_high": 0.06,
-   "market_time": 1798135201,
-   "score": 8,
-   "categories": {
-    "attention": 8,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "#18 on Reddit (4 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 3555424731136,
-   "earnings_ts": 1793217600,
-   "headlines": []
-  },
-  {
-   "symbol": "ES",
-   "name": "Eversource Energy (D/B/A)",
+   "symbol": "MS",
+   "name": "Morgan Stanley",
    "instrument_type": "EQUITY",
    "exchange": "NYSE",
-   "price": 70.31,
-   "day_change_pct": 1.5,
-   "relative_volume": 0.41,
-   "avg_dollar_volume": 209872850,
-   "momentum_20d_pct": -3.09,
-   "above_ma20_pct": -0.38,
-   "daily_volatility_pct": 0.84,
-   "pct_below_52w_high": 8.18,
-   "pct_below_day_high": 0.04,
-   "market_time": 1798135202,
-   "score": 8,
-   "categories": {
-    "attention": 8,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "#19 on Reddit (4 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 26484000768,
-   "earnings_ts": 1793826000,
-   "headlines": []
-  },
-  {
-   "symbol": "MSTR",
-   "name": "Strategy Inc",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 65.9,
-   "day_change_pct": 7.31,
-   "relative_volume": 0.89,
-   "avg_dollar_volume": 2353033454,
-   "momentum_20d_pct": -17.58,
-   "above_ma20_pct": -1.51,
-   "daily_volatility_pct": 6.15,
-   "pct_below_52w_high": 66.55,
-   "pct_below_day_high": 0.64,
-   "market_time": 1798135201,
-   "score": 7,
-   "categories": {
-    "attention": 0,
-    "tape": 7,
-    "insider": 0
-   },
-   "reasons": [
-    "Up 7.3% today",
-    "On Yahoo's top gainers list",
-    "On Yahoo's most active list"
-   ],
-   "flags": [
-    "Very volatile: typical daily swing 6.2%"
-   ],
-   "market_cap": 28708198400,
-   "earnings_ts": 1793304000,
-   "headlines": []
-  },
-  {
-   "symbol": "CVX",
-   "name": "Chevron Corporation",
-   "instrument_type": "EQUITY",
-   "exchange": "NYSE",
-   "price": 209.73,
-   "day_change_pct": 0.59,
-   "relative_volume": 0.26,
-   "avg_dollar_volume": 1730360265,
-   "momentum_20d_pct": -0.58,
-   "above_ma20_pct": 1.46,
-   "daily_volatility_pct": 1.75,
-   "pct_below_52w_high": 11.31,
-   "pct_below_day_high": 0.26,
-   "market_time": 1798135357,
+   "price": 168.66,
+   "day_change_pct": 0.56,
+   "relative_volume": 0.22,
+   "avg_dollar_volume": 1115688543,
+   "momentum_20d_pct": 0.66,
+   "above_ma20_pct": 0.63,
+   "daily_volatility_pct": 1.61,
+   "pct_below_52w_high": 27.38,
+   "pct_below_day_high": 0.37,
+   "market_time": 1798135260,
    "score": 6,
    "categories": {
     "attention": 6,
@@ -4767,66 +4653,8 @@
     "Trending on Stocktwits"
    ],
    "flags": [],
-   "market_cap": 409236406272,
-   "earnings_ts": 1793363400,
-   "headlines": []
-  },
-  {
-   "symbol": "NTLA",
-   "name": "Intellia Therapeutics, Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGM",
-   "price": 9.52,
-   "day_change_pct": -0.0,
-   "relative_volume": 0.27,
-   "avg_dollar_volume": 33118511,
-   "momentum_20d_pct": -7.66,
-   "above_ma20_pct": -6.71,
-   "daily_volatility_pct": 4.3,
-   "pct_below_52w_high": 48.48,
-   "pct_below_day_high": 1.3,
-   "market_time": 1798135200,
-   "score": 6,
-   "categories": {
-    "attention": 6,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "Trending on Stocktwits"
-   ],
-   "flags": [],
-   "market_cap": 1336213120,
-   "earnings_ts": 1793885400,
-   "headlines": []
-  },
-  {
-   "symbol": "PEP",
-   "name": "Pepsico, Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 141.93,
-   "day_change_pct": 1.6,
-   "relative_volume": 0.34,
-   "avg_dollar_volume": 1308872322,
-   "momentum_20d_pct": -1.39,
-   "above_ma20_pct": 2.32,
-   "daily_volatility_pct": 1.34,
-   "pct_below_52w_high": 17.23,
-   "pct_below_day_high": 0.11,
-   "market_time": 1798135200,
-   "score": 6,
-   "categories": {
-    "attention": 6,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "Trending on Stocktwits"
-   ],
-   "flags": [],
-   "market_cap": 193413840896,
-   "earnings_ts": 1802266200,
+   "market_cap": 263622983680,
+   "earnings_ts": 1799933400,
    "headlines": []
   },
   {
@@ -4851,70 +4679,12 @@
     "insider": 0
    },
    "reasons": [
-    "#37 on Reddit (2 mentions/24h)",
+    "#32 on Reddit (2 mentions/24h)",
     "On Yahoo's most active list"
    ],
    "flags": [],
    "market_cap": 303327051776,
    "earnings_ts": 1793304000,
-   "headlines": []
-  },
-  {
-   "symbol": "TSM",
-   "name": "Taiwan Semiconductor Manufactur",
-   "instrument_type": "EQUITY",
-   "exchange": "NYSE",
-   "price": 348.11,
-   "day_change_pct": -0.5,
-   "relative_volume": 0.29,
-   "avg_dollar_volume": 4813603726,
-   "momentum_20d_pct": 1.69,
-   "above_ma20_pct": 0.02,
-   "daily_volatility_pct": 3.3,
-   "pct_below_52w_high": 28.59,
-   "pct_below_day_high": 1.33,
-   "market_time": 1798135202,
-   "score": 4,
-   "categories": {
-    "attention": 4,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "#23 on Reddit (3 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 1805463060480,
-   "earnings_ts": 1799933400,
-   "headlines": []
-  },
-  {
-   "symbol": "GL",
-   "name": "Globe Life Inc.",
-   "instrument_type": "EQUITY",
-   "exchange": "NYSE",
-   "price": 142.88,
-   "day_change_pct": 0.77,
-   "relative_volume": 0.44,
-   "avg_dollar_volume": 103478337,
-   "momentum_20d_pct": -8.23,
-   "above_ma20_pct": -3.67,
-   "daily_volatility_pct": 1.38,
-   "pct_below_52w_high": 25.41,
-   "pct_below_day_high": 0.17,
-   "market_time": 1798135202,
-   "score": 4,
-   "categories": {
-    "attention": 4,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "#25 on Reddit (3 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 10778829824,
-   "earnings_ts": 1792612800,
    "headlines": []
   },
   {
@@ -4939,13 +4709,100 @@
     "insider": 0
    },
    "reasons": [
-    "#32 on Reddit (3 mentions/24h)"
+    "#22 on Reddit (4 mentions/24h)"
    ],
    "flags": [
     "Very volatile: typical daily swing 7.6%"
    ],
    "market_cap": 2232079616,
    "earnings_ts": 1794517200,
+   "headlines": []
+  },
+  {
+   "symbol": "PR",
+   "name": "Permian Resources Corporation",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 20.69,
+   "day_change_pct": 1.32,
+   "relative_volume": 0.29,
+   "avg_dollar_volume": 237679101,
+   "momentum_20d_pct": -2.95,
+   "above_ma20_pct": -0.46,
+   "daily_volatility_pct": 2.53,
+   "pct_below_52w_high": 20.62,
+   "pct_below_day_high": 0.41,
+   "market_time": 1798135202,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#24 on Reddit (4 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 17353238528,
+   "earnings_ts": 1793826000,
+   "headlines": []
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NasdaqGS",
+   "price": 292.91,
+   "day_change_pct": 1.21,
+   "relative_volume": 0.37,
+   "avg_dollar_volume": 10306605559,
+   "momentum_20d_pct": 7.25,
+   "above_ma20_pct": 3.97,
+   "daily_volatility_pct": 2.56,
+   "pct_below_52w_high": 28.32,
+   "pct_below_day_high": 0.21,
+   "market_time": 1798135201,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#28 on Reddit (3 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 3601035427840,
+   "earnings_ts": 1793217600,
+   "headlines": []
+  },
+  {
+   "symbol": "TSM",
+   "name": "Taiwan Semiconductor Manufactur",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 348.11,
+   "day_change_pct": -0.5,
+   "relative_volume": 0.29,
+   "avg_dollar_volume": 4813603726,
+   "momentum_20d_pct": 1.69,
+   "above_ma20_pct": 0.02,
+   "daily_volatility_pct": 3.3,
+   "pct_below_52w_high": 28.59,
+   "pct_below_day_high": 1.33,
+   "market_time": 1798135202,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#31 on Reddit (2 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 1805463060480,
+   "earnings_ts": 1799933400,
    "headlines": []
   },
   {
@@ -4970,11 +4827,40 @@
     "insider": 0
    },
    "reasons": [
-    "#39 on Reddit (2 mentions/24h)"
+    "#34 on Reddit (2 mentions/24h)"
    ],
    "flags": [],
    "market_cap": 65393479680,
    "earnings_ts": 1793826000,
+   "headlines": []
+  },
+  {
+   "symbol": "GL",
+   "name": "Globe Life Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 142.88,
+   "day_change_pct": 0.77,
+   "relative_volume": 0.44,
+   "avg_dollar_volume": 103478337,
+   "momentum_20d_pct": -8.23,
+   "above_ma20_pct": -3.67,
+   "daily_volatility_pct": 1.38,
+   "pct_below_52w_high": 25.41,
+   "pct_below_day_high": 0.17,
+   "market_time": 1798135202,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#35 on Reddit (2 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 10778829824,
+   "earnings_ts": 1792612800,
    "headlines": []
   },
   {
@@ -4999,7 +4885,7 @@
     "insider": 0
    },
    "reasons": [
-    "#42 on Reddit (2 mentions/24h)"
+    "#36 on Reddit (2 mentions/24h)"
    ],
    "flags": [],
    "market_cap": 15941036032,
@@ -5007,19 +4893,19 @@
    "headlines": []
   },
   {
-   "symbol": "RMD",
-   "name": "ResMed Inc.",
+   "symbol": "NOW",
+   "name": "ServiceNow, Inc.",
    "instrument_type": "EQUITY",
    "exchange": "NYSE",
-   "price": 243.21,
-   "day_change_pct": 0.58,
-   "relative_volume": 0.16,
-   "avg_dollar_volume": 263096532,
-   "momentum_20d_pct": -1.01,
-   "above_ma20_pct": 1.91,
-   "daily_volatility_pct": 1.3,
-   "pct_below_52w_high": 12.41,
-   "pct_below_day_high": 0.14,
+   "price": 80.26,
+   "day_change_pct": 2.79,
+   "relative_volume": 0.35,
+   "avg_dollar_volume": 1531042257,
+   "momentum_20d_pct": -12.91,
+   "above_ma20_pct": -3.47,
+   "daily_volatility_pct": 2.46,
+   "pct_below_52w_high": 49.68,
+   "pct_below_day_high": 0.01,
    "market_time": 1798135202,
    "score": 4,
    "categories": {
@@ -5028,56 +4914,27 @@
     "insider": 0
    },
    "reasons": [
-    "#43 on Reddit (2 mentions/24h)"
+    "#37 on Reddit (2 mentions/24h)"
    ],
    "flags": [],
-   "market_cap": 34209208320,
-   "earnings_ts": 1793304000,
+   "market_cap": 83303219200,
+   "earnings_ts": 1793217600,
    "headlines": []
   },
   {
-   "symbol": "ASML",
-   "name": "ASML Holding N.V. - New York Re",
-   "instrument_type": "EQUITY",
-   "exchange": "NasdaqGS",
-   "price": 1344.54,
-   "day_change_pct": -1.5,
-   "relative_volume": 0.4,
-   "avg_dollar_volume": 2325758655,
-   "momentum_20d_pct": 3.18,
-   "above_ma20_pct": 0.94,
-   "daily_volatility_pct": 3.01,
-   "pct_below_52w_high": 32.77,
-   "pct_below_day_high": 1.39,
-   "market_time": 1798135201,
-   "score": 4,
-   "categories": {
-    "attention": 4,
-    "tape": 0,
-    "insider": 0
-   },
-   "reasons": [
-    "#45 on Reddit (2 mentions/24h)"
-   ],
-   "flags": [],
-   "market_cap": 518209568768,
-   "earnings_ts": 1801056600,
-   "headlines": []
-  },
-  {
-   "symbol": "MT",
-   "name": "Arcelor Mittal NY Registry Shar",
+   "symbol": "IT",
+   "name": "Gartner, Inc.",
    "instrument_type": "EQUITY",
    "exchange": "NYSE",
-   "price": 61.62,
-   "day_change_pct": 0.62,
-   "relative_volume": 0.23,
-   "avg_dollar_volume": 73245185,
-   "momentum_20d_pct": 6.41,
-   "above_ma20_pct": 3.07,
-   "daily_volatility_pct": 2.31,
-   "pct_below_52w_high": 22.67,
-   "pct_below_day_high": 0.32,
+   "price": 175.25,
+   "day_change_pct": 2.33,
+   "relative_volume": 0.2,
+   "avg_dollar_volume": 149503981,
+   "momentum_20d_pct": -5.17,
+   "above_ma20_pct": -2.44,
+   "daily_volatility_pct": 2.15,
+   "pct_below_52w_high": 31.45,
+   "pct_below_day_high": 0.0,
    "market_time": 1798135202,
    "score": 4,
    "categories": {
@@ -5086,11 +4943,40 @@
     "insider": 0
    },
    "reasons": [
-    "#46 on Reddit (2 mentions/24h)"
+    "#38 on Reddit (2 mentions/24h)"
    ],
    "flags": [],
-   "market_cap": 46334230528,
-   "earnings_ts": 1801747800,
+   "market_cap": 11055006720,
+   "earnings_ts": 1793712600,
+   "headlines": []
+  },
+  {
+   "symbol": "WH",
+   "name": "Wyndham Hotels & Resorts, Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 75.69,
+   "day_change_pct": -0.28,
+   "relative_volume": 0.61,
+   "avg_dollar_volume": 81597435,
+   "momentum_20d_pct": -6.28,
+   "above_ma20_pct": -2.91,
+   "daily_volatility_pct": 1.47,
+   "pct_below_52w_high": 16.23,
+   "pct_below_day_high": 1.01,
+   "market_time": 1798135202,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#39 on Reddit (2 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 5517861888,
+   "earnings_ts": 1792612800,
    "headlines": []
   },
   {
@@ -5115,15 +5001,102 @@
     "insider": 0
    },
    "reasons": [
-    "#48 on Reddit (2 mentions/24h)"
+    "#41 on Reddit (2 mentions/24h)"
    ],
    "flags": [],
    "market_cap": 1655879424,
    "earnings_ts": 1793653200,
    "headlines": []
+  },
+  {
+   "symbol": "UBER",
+   "name": "Uber Technologies, Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 61.67,
+   "day_change_pct": 0.74,
+   "relative_volume": 0.29,
+   "avg_dollar_volume": 1378095592,
+   "momentum_20d_pct": -7.05,
+   "above_ma20_pct": -1.09,
+   "daily_volatility_pct": 1.53,
+   "pct_below_52w_high": 30.11,
+   "pct_below_day_high": 0.09,
+   "market_time": 1798135202,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#43 on Reddit (2 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 125923852288,
+   "earnings_ts": 1793799000,
+   "headlines": []
+  },
+  {
+   "symbol": "SF",
+   "name": "Stifel Financial Corporation",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 64.98,
+   "day_change_pct": 0.37,
+   "relative_volume": 0.62,
+   "avg_dollar_volume": 96520215,
+   "momentum_20d_pct": -5.39,
+   "above_ma20_pct": -0.83,
+   "daily_volatility_pct": 1.32,
+   "pct_below_52w_high": 27.66,
+   "pct_below_day_high": 0.37,
+   "market_time": 1798135202,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#44 on Reddit (2 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 9697408000,
+   "earnings_ts": 1792585800,
+   "headlines": []
+  },
+  {
+   "symbol": "OR",
+   "name": "OR Royalties Inc.",
+   "instrument_type": "EQUITY",
+   "exchange": "NYSE",
+   "price": 34.64,
+   "day_change_pct": 0.35,
+   "relative_volume": 0.48,
+   "avg_dollar_volume": 24666266,
+   "momentum_20d_pct": 5.07,
+   "above_ma20_pct": -1.18,
+   "daily_volatility_pct": 2.37,
+   "pct_below_52w_high": 27.92,
+   "pct_below_day_high": 0.94,
+   "market_time": 1798135202,
+   "score": 4,
+   "categories": {
+    "attention": 4,
+    "tape": 0,
+    "insider": 0
+   },
+   "reasons": [
+    "#45 on Reddit (2 mentions/24h)"
+   ],
+   "flags": [],
+   "market_cap": 6457127424,
+   "earnings_ts": 1794430800,
+   "headlines": []
   }
  ],
- "latest_at": 1798387126,
+ "latest_at": 1798403398,
  "digest_day": "2026-12-24",
  "failure_notice_day": null,
  "brief": null,
